@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>The Community Kitchen contact page</title>
+    <meta description="contact details and social media of the community kithchen for potentional donators or volunteers to ask more questions">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+       
+        <nav class="navbar">
+            <div class="logo-container">
+                <img src="images/logo.png" alt="The Community Kitchen Logo" class="logo" />
+            </div>
+            <div class="nav-links">
+                <a href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="support.html">Support Us</a>
+                <a href="involved.html">Get Involved</a>
+                <a class="active" href="contact.html">Contact Us</a>
+            </div>
+            <div class="search-container">
+                <input type="text" placeholder="Search...">
+                <button type="submit">Search</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+<!-- contact-container -->
+        <div class="contact-container">
+            <h2>CONTACT INFO:</h2>
+        <p>
+            <img src="images/mail.png" alt="email" class="email"/><div></div>
+            <a href="mailto:theCommunityKitchen@gmail.com" class="email-link">theCommunityKitchen@gmail.com</a></p>
+            
+        </br></br></br>
+
+        <p><img src="images/phone.png" alt="phone" class="phone"/><div></div>
+        <a href="tel:073 418 4538" class="phone-link">073 418 4538</a>
+        </p>
+
+        <div></div>
+        </div>
+<!-- media container -->
+        <div class="media-container">
+            <h2>SOCIAL MEDIA:</h2>
+            <h3>click on the image to access the link </h3>
+        <a href="https://www.facebook.com/theCommunityKitchen/"><img src="images/facebook.png" alt="Facebook" class="facebook"></a>
+        
+        <p class="Facebook">Facebook: TheCommunityKitchen</p>
+        </br></br></br>
+        <a href="https://www.instagram.com/The_Community_Kitchen/"><img src="images/instagram.png" alt="Instagram" class="instagram"></a>
+        
+        <p class="insta">Instagram: The_Community_Kitchen</p></div>
+
+        <div class="Partnership-container">
+        <div class="pheading">Partnership: </div></br>
+        </br>
+        <p class="partner-text"> If you’d like to join our projects or get some insight into the issues of homelessness and the
+        battle of hunger, send us an email to <a href="mailto:theCommunityKitchen.margieL@gmail.com" class="email">theCommunityKitchen.margieL@gmail.com</a>. We’d love to hear from you</p>
+        </p></div>
+<!-- Location container -->
+       <div class="loc-container">
+        <div></div>
+         <div class="locheading">Loaction: </div>
+           <p class="loc-text"> 2 Saratoga Ave, Wetton, Cape Town, 7780 </p>
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d476.8627054841324!2d18.51747444557389!3d-34.009861042524776!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x1dcc4381ec706967%3A0x1bd572ac74ed1bc8!2s2%20Saratoga%20Ave%2C%20Turf%20Hall%20Estate%2C%20Cape%20Town%2C%207780!5e0!3m2!1sen!2sza!4v1727274530012!5m2!1sen!2sza" class="loc-frame" width="500" height="180" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe> 
+        </div>
+
+      
+<div class="form-container">
+    <div class="pheading2">Collaborate with Us: </div> 
+    <form  action="mailto:theCommunityKitchen@gmail.com.com" method="post" enctype="text/plain"id="collabForm" onsubmit="return validateForm()">
+        <label for="name">Name:</label>
+        <input type="text" id="name" name="name" placeholder="Your Name">
+
+        <label for="phone">Phone Number:</label>
+        <input type="tel" id="phone" name="phone" placeholder="Your Phone Number">
+
+        <label for="message">Message:</label>
+        <input type="text" id="message" name="message" placeholder="Your Message">
+
+        <button type="submit">Submit</button>
+        <p id="error-message" style="color: red; display: none;"></p> 
+    </form>
+</div>
+
+<script>
+    
+    function validateForm() {
+        const name = document.getElementById("name").value;
+        const phone = document.getElementById("phone").value;
+        const message = document.getElementById("message").value;
+        const errorMessage = document.getElementById("error-message");
+
+        if (!name || !phone || !message) {
+            errorMessage.textContent = "Please fill in all fields.";
+            errorMessage.style.display = "block"; // Show error message
+            return false; // Prevent form submission
+        }
+
+        // Clear form fields after submission
+        document.getElementById("collabForm").reset();
+        errorMessage.style.display = "none"; // Hide error message
+        alert("Thank you for reaching out! We'll be in touch soon.");
+        return false; // Remove this line if form should submit
+    }
+</script>
+
+
+    </main>
+
+
+    <footer>
+        <div class="footer">
+            
+            <div class="footer-logo">
+                <img src="images/logo.png" alt="The Community Kitchen Logo" class="logo2">
+            </div>
+    
+            
+            <div class="footer-links">
+                <div class="footer-column">
+                    <ul class="footer-menu">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="support.html">Support Us</a></li>
+                        <li><a href="involved.html">Get Involved</a></li>
+                    </ul>
+                </div>
+    
+                <div class="footer-column">
+                    <ul class="footer-menu">
+                        <li><a href="support.html"><button type="button" class="fbutton">Donate Now</button></a></li>
+                        <li><a href="https://forms.gle/qVfztKaiqzxxrz7d7"><button type="button" class="fbutton">Volunteer</button></a></li>
+                    </ul>
+                </div>
+    
+                <div class="footer-column">
+                    <ul class="footer-menu">
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="mailto:theCommunityKitchen@gmail.com">theCommunityKitchen@gmail.com</a></li>
+                        <li><a href="tel:073 418 4538">073 418 4538</a></li>
+                    </ul>
+    
+                    
+                    <ul class="footer-media">
+                        <li><a href="https://www.facebook.com/theCommunityKitchen/"><img src="images/facebook.png" alt="Facebook" class="social-icon"></a></li>
+                        <li><a href="https://www.instagram.com/The_Community_Kitchen/"><img src="images/instagram.png" alt="Instagram" class="social-icon"></a></li>
+                    </ul>
+                </div>
+            </div>
+    
+           
+            <div class="copyright">
+                © 2024 The Community Kitchen. All rights reserved.
+            </div>
+        </div>
+    </footer>
+</body>
+
+</html>

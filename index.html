@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>The Community Kitchen homepage</title>
+    <meta name="description" content="The Community Kitchen is a non-profit organization. We aim to nourish young and old people
+    through filling and nutritious meals.We open our doors to anyone in need of a meal, no matter your
+    circumstance.The kitchen runs solely on volunteers, who are willing to give their time.  We are in
+    collaborations with no big
+    partners but will give thanks to MrHooisains bakery, who has been providing sweet treats and goods for the
+    kitchen every sunday since 2019.">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <header>
+        <!-- navigation bar -->
+        <nav class="navbar">
+            <div class="logo-container">
+                <img src="images/logo.png"
+                    alt="The Community Kitchen logo: of a green square with the name in the middle and a 'roof' over its head. class="
+                    logo" />
+            </div>
+            <!-- navigation links -->
+            <div class="nav-links">
+                <a class="active" href="index.html">Home</a>
+                <a href="about.html">About Us</a>
+                <a href="support.html">Support Us</a>
+                <a href="involved.html">Get Involved</a>
+                <a href="contact.html">Contact Us</a>
+            </div>
+
+            <!-- search block -->
+            <div class="search-container">
+                <input type="text" placeholder="Search...">
+                <button type="submit">Search</button>
+            </div>
+        </nav>
+    </header>
+
+    <!-- backround image with text overlap -->
+    <div class="hero-section">
+        <h1 class="main-heading"> The Community Kitchen </h1>
+        </br>
+        <p class="hero-text">"Nourishment for the people"</p>
+    </div>
+    <!-- intro text block -->
+    <div class="intro">
+        <h2> WHO ARE WE?</h2>
+        <p class="intro-p">The Community Kitchen is a non-profit organization. We aim to nourish young and old people
+            through filling and nutritious meals.</br>We open our doors to anyone in need of a meal, no matter your
+            circumstance.The kitchen runs solely on volunteers, who are willing to give their time. </br></br> We are in
+            collaborations with no big
+            partners but will give thanks to MrHooisains bakery, who has been providing sweet treats and goods for the
+            kitchen every sunday since 2019.
+            </br>
+            <a href="about.html"><button class="aboutbtn">ABOUT US</button>
+        </p></a><!-- button linked to intro page -->
+    </div>
+    <!-- images right aligned with text -->
+    <div class="sandwiches">
+        <img src="images/children.jpg" alt="Children receiving sandwiches">
+        <div class="notes">Sandwiches handed out to the local public school, Edgewood. The community is struggling,
+            children are going to school hungry. </div>
+    </div>
+
+    <div class="feed">
+        <img src="images/feed.jpg" alt="feed">
+        <div class="notes"> Soup handed out, outside the kitchen on freedom day too the community. The community Kitchen
+            is our only hope to battle food insercurity</div>
+    </div>
+    <!-- banner -->
+    <div class="banner">
+        <div class="banner-text">
+            Open to the community on <span class="highlight">Tuesdays to Thursdays from 12-3pm </span> and <span
+                class="highlight">Saturdays to Sundays from 12 to 5pm.</span>
+        </div>
+    </div>
+
+    <div class="meal">
+        <img src="images/dish.jpg" alt="A delicious meal served at the kitchen">
+        <div class="meal-p">"A meal or sandwich may not be much to you, but to someone else, it’s a sign of hope." -
+            Margie
+            Lopes
+        </div>
+    </div>
+
+
+    <footer>
+        <div class="footer">
+            <!-- Logo Section -->
+            <div class="footer-logo">
+                <img src="images/logo.png" alt="The Community Kitchen Logo" class="logo2">
+            </div>
+
+            <!-- Links Section -->
+            <div class="footer-links">
+                <div class="footer-column">
+                    <ul class="footer-menu">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="support.html">Support Us</a></li>
+                        <li><a href="involved.html">Get Involved</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-column">
+                    <ul class="footer-menu">
+                        <li><a href="support.html"><button type="button" class="fbutton">Donate Now</button></a></li>
+                        <li><a href="https://forms.gle/qVfztKaiqzxxrz7d7"><button type="button"
+                                    class="fbutton">Volunteer</button></a></li>
+                        <li>
+                            <div class="newsletter-container">
+                                <h3 class="newsletter-header">Subscribe to our Newsletter</h3>
+                                <iframe
+                                    src="https://docs.google.com/forms/d/e/1FAIpQLSdxARWVQv0D41R4oFUmCJJJwfyh1FVcoyYToPavqnFFORB_fA/viewform?embedded=true"
+                                    width="100%" height="80" frameborder="0" marginheight="0" marginwidth="0"
+                                    style="border-radius: 8px; padding: 5px;">
+                                    Loading…
+                                </iframe>
+                            </div>
+                        </li>
+                </div>
+
+                <div class="footer-column">
+                    <ul class="footer-menu">
+                        <li><a href="contact.html">Contact Us</a></li>
+                        <li><a href="mailto:theCommunityKitchen@gmail.com">theCommunityKitchen@gmail.com</a></li>
+                        <li><a href="tel:073 418 4538">073 418 4538</a></li>
+                    </ul>
+
+                    <!-- Social Media Icons -->
+                    <ul class="footer-media">
+                        <li><a href="https://www.facebook.com/theCommunityKitchen/"><img src="images/facebook.png"
+                                    alt="Facebook" class="social-icon"></a></li>
+                        <li><a href="https://www.instagram.com/The_Community_Kitchen/"><img src="images/instagram.png"
+                                    alt="Instagram" class="social-icon"></a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Copyright Section -->
+            <div class="copyright">
+                © <span id="year"></span> The Community Kitchen. All rights reserved.
+            </div>
+
+            <script>
+                var theDate = new Date();
+                document.getElementById('year').innerHTML = theDate.getFullYear();
+            </script>
+
+
+
+        </div>
+    </footer>
+
+</body>
+
+</body>
+
+</html>
